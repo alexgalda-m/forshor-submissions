@@ -5261,6 +5261,79 @@
     "form": "signed_product"
    },
    "phaseProductEntry": "89111286eea03260c2383e54229088d877d1d78a"
+  },
+  {
+   "policy_id": "0575d97061b20399455bccf3ab42aaf9dd6e9820",
+   "digest": "4eedafea0b0971f466ac08820b5188dbc3a02ba2aa93151d23f13d3d0da020da",
+   "mode": "PhaseProduct",
+   "board": "pp",
+   "sha256": "4666a929e6976b6b83b845e80f597d8d48a7419267327c4acd25acfbb7b4553a",
+   "path": "results/policy-submissions/0575d97061b20399455bccf3ab42aaf9dd6e9820",
+   "source": {
+    "repository": "zapatacomputing/forshor-submissions",
+    "pr_number": 358,
+    "github_login": "Rqcker",
+    "run_id": "49026922169",
+    "created_at": "2026-12-12T21:14:55+00:00"
+   },
+   "summarySha256": "bb700d1061b3091def186b62b19c46e194059023d4d8bb11070be4607a265dff",
+   "route": "tree",
+   "readout": "semiclassical",
+   "boards": [
+    "full"
+   ],
+   "comparator": {
+    "comparator": "HRS-PP-hybrid",
+    "readout": "semiclassical",
+    "approx_ct": {
+     "wide": {
+      "cut": "truncated",
+      "t": 33
+     },
+     "carry": {
+      "cut": "truncated",
+      "t": 33
+     },
+     "accum": {
+      "cut": "truncated",
+      "t": 33
+     },
+     "low": {
+      "cut": "truncated",
+      "t": 33
+     }
+    },
+    "scaled_route": "A",
+    "design": {
+     "data": {
+      "backend": "catalytic",
+      "max_error": "188050233047022327466493809e-30",
+      "target": "approximate"
+     },
+     "work": {
+      "backend": "catalytic",
+      "max_error": "215944194942499009191240027e-30",
+      "target": "approximate"
+     }
+    },
+    "step3": "flag_carry"
+   },
+   "synthesis": {
+    "comparator": "mixed_fallback",
+    "data": "mixed_fallback",
+    "rest": "mixed_fallback",
+    "step1": "mixed_fallback",
+    "step2": "mixed_fallback",
+    "step4": "mixed_fallback",
+    "step5": "mixed_fallback",
+    "work": "mixed_fallback"
+   },
+   "tKind": "expected",
+   "leaf": {
+    "schema": "forshor.phase-leaf/v1",
+    "form": "signed_product"
+   },
+   "phaseProductEntry": "89111286eea03260c2383e54229088d877d1d78a"
   }
  ]
 }
