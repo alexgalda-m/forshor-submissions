@@ -1,0 +1,14 @@
+\section*{Reversible interpolation by splitting even and odd powers}
+
+I write a degree-seven polynomial as $F(x)=E(x^2)+xO(x^2)$.
+A common sequence of reversible row operations evaluates both cubics.
+After adding a multiple of the odd part to the even part, a second
+addition with twice the opposite coefficient gives the other sign.
+Homogeneous evaluation handles the reciprocal points.
+
+The eight-way table uses 167 scaled additions. The five-way table
+uses 52. The comparison is ssenge's ForShor PR 354, with 200 and 52
+additions at the same widths. Both policies use 286 leaf calls and
+54340 rotations. At a first-level width of 275 bits, the difference of
+33 additions on three operands saves $33\cdot 3\cdot 4\cdot274 =
+108504$ T gates while keeping the same qubit count and rotation budget.
