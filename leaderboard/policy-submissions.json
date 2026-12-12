@@ -5334,6 +5334,30 @@
     "form": "signed_product"
    },
    "phaseProductEntry": "89111286eea03260c2383e54229088d877d1d78a"
+  },
+  {
+   "policy_id": "ab15014690fb1b66665b6f06809cfa1d83a70fd5",
+   "digest": "ba0c9e1dc7225d73321b9e79db2eb6a00115abc2a8e870b44e64bdac30e63b11",
+   "mode": "PhaseTripleProduct",
+   "board": "ptp",
+   "sha256": "adf97385f9e307b664396440210770add62d170f84a11b1f9ec1d78d535b65ac",
+   "path": "results/policy-submissions/ab15014690fb1b66665b6f06809cfa1d83a70fd5",
+   "source": {
+    "repository": "zapatacomputing/forshor-submissions",
+    "pr_number": 359,
+    "github_login": "ssenge",
+    "run_id": "49038988745",
+    "created_at": "2026-12-12T23:18:33Z"
+   },
+   "readout": "coherent",
+   "boards": [
+    "ptp"
+   ],
+   "leaf": {
+    "schema": "forshor.phase-leaf/v1",
+    "form": "rotations",
+    "method": "mixed_fallback"
+   }
   }
  ]
 }
