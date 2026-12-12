@@ -5188,6 +5188,79 @@
     "schema": "forshor.phase-leaf/v1",
     "form": "signed_product"
    }
+  },
+  {
+   "policy_id": "927883f40279c6b1c28bf891f8cde7319f8db0bd",
+   "digest": "4eedafea0b0971f466ac08820b5188dbc3a02ba2aa93151d23f13d3d0da020da",
+   "mode": "PhaseProduct",
+   "board": "pp",
+   "sha256": "cff434274573fba9e624fe0ce5f37fd7b1dc621ee55665a7eab973e89c36ebd0",
+   "path": "results/policy-submissions/927883f40279c6b1c28bf891f8cde7319f8db0bd",
+   "source": {
+    "repository": "zapatacomputing/forshor-submissions",
+    "pr_number": 357,
+    "github_login": "MarkNDeaconu",
+    "run_id": "49025103683",
+    "created_at": "2026-12-12T20:56:28+00:00"
+   },
+   "summarySha256": "b3ba511bfee290294843dc8e1af22187e93434b8ea43b34ea698593b85b8eef9",
+   "route": "tree",
+   "readout": "semiclassical",
+   "boards": [
+    "full"
+   ],
+   "comparator": {
+    "comparator": "HRS-PP-hybrid",
+    "readout": "semiclassical",
+    "approx_ct": {
+     "wide": {
+      "cut": "truncated",
+      "t": 33
+     },
+     "carry": {
+      "cut": "truncated",
+      "t": 33
+     },
+     "accum": {
+      "cut": "truncated",
+      "t": 33
+     },
+     "low": {
+      "cut": "truncated",
+      "t": 33
+     }
+    },
+    "scaled_route": "A",
+    "design": {
+     "data": {
+      "backend": "catalytic",
+      "max_error": "188050233047022327466493808e-30",
+      "target": "approximate"
+     },
+     "work": {
+      "backend": "catalytic",
+      "max_error": "215944194942499009191240027e-30",
+      "target": "approximate"
+     }
+    },
+    "step3": "flag_carry"
+   },
+   "synthesis": {
+    "comparator": "mixed_fallback",
+    "data": "mixed_fallback",
+    "rest": "mixed_fallback",
+    "step1": "mixed_fallback",
+    "step2": "mixed_fallback",
+    "step4": "mixed_fallback",
+    "step5": "mixed_fallback",
+    "work": "mixed_fallback"
+   },
+   "tKind": "expected",
+   "leaf": {
+    "schema": "forshor.phase-leaf/v1",
+    "form": "signed_product"
+   },
+   "phaseProductEntry": "89111286eea03260c2383e54229088d877d1d78a"
   }
  ]
 }

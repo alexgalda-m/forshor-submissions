@@ -1,0 +1,27 @@
+\section*{Shared recursion for semiclassical order finding}
+
+This design uses the signed-product tree of the named PhaseProduct
+entry. It builds on the public policies of ssenge in ForShor PRs
+332 and 345, including the semiclassical readout, the HRS hybrid
+comparator with a carry flag, the catalytic data and work Fourier
+transforms and mixed fallback synthesis.
+
+The main change is to choose the recursion separately at each
+evaluation point of a reversible product. I optimized those choices
+jointly across the main multiplication, the Fourier products and the
+comparator products. The tree has 474 internal nodes and four levels.
+It uses smaller products at the large inputs and stops early at small
+inputs. The additional workspace is charged at the peak of the run.
+
+I also tightened the wide comparator cutoff from 32 to 33 bits.
+All four comparator cutoffs are now 33 bits. The tighter cutoff
+leaves a larger share of the total error budget for synthesis.
+At fixed tree this saves about 212 million expected T gates.
+
+At $n=2048$ and $\delta=10^{-2}$, the local estimates relative to PR 345
+give about $34.857$ billion fewer fixed T gates and $12.399$ billion
+more expected T gates for rotation synthesis. The net saving is about
+$22.457$ billion expected T gates for 224 additional qubits.
+The local estimate is $5314$ qubits and approximately
+$470.474$ billion expected T gates. This is a model estimate for
+the specified circuit and precision.
