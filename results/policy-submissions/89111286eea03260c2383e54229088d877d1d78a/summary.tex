@@ -1,0 +1,27 @@
+\section*{A PhaseProduct tree for the arithmetic in order finding}
+
+A single order-finding circuit uses PhaseProduct on inputs of very
+different lengths. A split that works well on a large multiplication
+can make a small Fourier product more expensive. I optimized one
+shared recursion tree against the multiplicities of these calls.
+
+The construction builds on ssenge's public PhaseProduct policy
+(ForShor PR 332) and the order-finding design in PR 345. It reuses
+five reversible evaluation programs, changes where they apply, and
+adds reversible shift pairs to selected programs. The pairs restore
+the operand. Their intermediate widths enter the exact resource
+calculation, so the cost of a wider workspace is included.
+
+The tree starts with a six-way split. Each of its eleven evaluation
+points has an independent subtree. Each child receives the signed
+width required at its own point. When a split fails to reduce the
+width, the standard lowering uses the signed product directly.
+For example, a low limb shifted left by 31 bits and back requires
+38 bits at a 38-bit input, so this split stops. At a 2348-bit input
+the same program uses a 423-bit workspace per limb and splits
+into eleven products with widths ranging from 392 to 402 bits.
+
+The search keeps alternatives at different peak workspace budgets
+and evaluates the resulting designs by the full-run score.
+This policy is the PhaseProduct input to that design. Its isolated
+PhaseProduct score was not the search objective.
