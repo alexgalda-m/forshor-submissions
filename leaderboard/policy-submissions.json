@@ -5481,6 +5481,79 @@
     "schema": "forshor.phase-leaf/v1",
     "form": "signed_product"
    }
+  },
+  {
+   "policy_id": "ac5e8012913a06cccd54879ad86206c2d8bdf7a4",
+   "digest": "6199863f5c10220766a6c428483dc37d5056b9c53f0dbe2710d5ee6680fdba2f",
+   "mode": "PhaseProduct",
+   "board": "pp",
+   "sha256": "0c6d32ba1de692d05538b991bc6fa121cd50adc8f5e27bb0c51be3d94e2ed2d5",
+   "path": "results/policy-submissions/ac5e8012913a06cccd54879ad86206c2d8bdf7a4",
+   "source": {
+    "repository": "zapatacomputing/forshor-submissions",
+    "pr_number": 364,
+    "github_login": "MarkNDeaconu",
+    "run_id": "49131776241",
+    "created_at": "2026-12-13T16:07:47+00:00"
+   },
+   "summarySha256": "3d86f2a2f1a1a2de6c2f4d21ac25bc9700a789de30287c633d1f8750ac1c5502",
+   "route": "tree",
+   "readout": "semiclassical",
+   "boards": [
+    "full"
+   ],
+   "comparator": {
+    "comparator": "HRS-PP-hybrid",
+    "readout": "semiclassical",
+    "approx_ct": {
+     "wide": {
+      "cut": "truncated",
+      "t": 33
+     },
+     "carry": {
+      "cut": "truncated",
+      "t": 33
+     },
+     "accum": {
+      "cut": "truncated",
+      "t": 33
+     },
+     "low": {
+      "cut": "truncated",
+      "t": 33
+     }
+    },
+    "scaled_route": "A",
+    "design": {
+     "data": {
+      "backend": "catalytic",
+      "max_error": "188050233047022327466493808e-30",
+      "target": "approximate"
+     },
+     "work": {
+      "backend": "catalytic",
+      "max_error": "215944194942499009191240027e-30",
+      "target": "approximate"
+     }
+    },
+    "step3": "flag_carry"
+   },
+   "synthesis": {
+    "comparator": "mixed_fallback",
+    "data": "mixed_fallback",
+    "rest": "mixed_fallback",
+    "step1": "mixed_fallback",
+    "step2": "mixed_fallback",
+    "step4": "mixed_fallback",
+    "step5": "mixed_fallback",
+    "work": "mixed_fallback"
+   },
+   "tKind": "expected",
+   "leaf": {
+    "schema": "forshor.phase-leaf/v1",
+    "form": "signed_product"
+   },
+   "phaseProductEntry": "e759e85d6170df409ae681129660ec9d8994c17b"
   }
  ]
 }

@@ -1,0 +1,30 @@
+\section*{Order finding with a 51-addition root}
+
+I kept the design choices of my PR 357, based on ssenge's PR 345.
+These include semiclassical readout, the HRS hybrid comparator
+with a carry flag, catalytic data and work Fourier transforms,
+and mixed fallback synthesis. All four comparator cutoffs are 33 bits.
+
+The six-limb root evaluates both signs of $1/2$, then $1/4$,
+before using the same two registers for $-1/3$ and $1/3$.
+In the transition from $1/4$ to $-1/3$, subtracting $2a_1$
+from a register before adding eight times that register to the
+accumulator removes a separate subtraction of $16a_1$.
+This leaves 51 scaled additions including the work to restore
+the inputs. Each of the eleven four-limb children uses 18
+additions. Seven include the point $2$ and four include $-2$.
+The shared tree has 474 internal nodes and depth four.
+
+To isolate the effect of the removed subtraction, I priced the same
+tree with the three original updates in place of the two shorter
+ones. The working widths, qubit count and rotation count agree.
+For each product that uses the root at working width $w$,
+one fewer scaled addition saves $8(w-1)$ T gates. The seven main
+products use $w=423$. Across those products and the Fourier
+products, the sum of $w-1$ per round is 6816. The saving over
+4095 rounds is therefore $223{,}292{,}160$ T gates.
+
+At $n=2048$ and $\delta=10^{-2}$ the full design costs an
+estimated 5314 qubits and 468.679 billion expected T gates.
+This saves about 1.795 billion expected T gates at the same
+qubit count as PR 357.
