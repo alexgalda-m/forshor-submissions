@@ -1,0 +1,52 @@
+\section*{A six-limb evaluation in 51 scaled additions}
+
+I adapted the signed-product tree from my PR 356 for order finding,
+building on ssenge's PRs 332 and 345. For input limbs $a_0,\ldots,a_5$,
+the root evaluates at
+\[
+0,\ \infty,\ 1/2,\ -1/2,\ 1/4,\ -1/3,\ 1/3,\ 1,\ -1,\ 2,\ -2.
+\]
+At $1/t$ the evaluation row is $(t^5,t^4,t^3,t^2,t,1)$.
+
+To see how the first three reciprocal points share work, set
+$B=4a_0+a_2$, $D=4a_1+a_3$, $E=4B+a_4$ and $O=4D+a_5$.
+The updates $X=2E+O$ and $Y=2O-X$ give the rows for $1/2$
+and $-1/2$. After reading $X$, update $D\gets D+16a_1$ and
+$X\gets X+8D$. Read $Y$, then use
+\[
+ X\gets X+32B+512a_0,\qquad
+ Y\gets (Y-X)/4,\qquad X\gets X-2Y.
+\]
+The division is exact. The row of $X$ is now
+$(1024,256,64,16,4,1)$, as required at $1/4$.
+
+I searched for shorter sequences on up to three registers while
+preserving the required evaluations. The final reduction occurs
+between $1/4$ and $-1/3$. A candidate used the three updates
+\[
+ X\gets X+8D,\qquad D\gets D-2a_1,\qquad X\gets X-16a_1.
+\]
+Using $D\gets D-2a_1$ first and then $X\gets X+8D$ produces
+the same two outputs in two additions. No evaluation intervenes.
+The program restores all six inputs.
+
+A 31-bit left shift of $a_0$ and its exact inverse set the
+working width. This lets the same tree stop at small products
+in the Fourier transforms used for order finding. Both shifts
+are included in the width calculation.
+
+\section*{Two four-limb evaluations in 18 scaled additions each}
+
+For the eleven products below the root, I searched for reversible
+programs that visit each required coefficient row and restore the
+four input registers. I joined partial programs when they reached
+the same matrix. Both programs evaluate at $0,\infty,\pm1,\pm1/2$.
+Seven products use $2$ as the seventh point and four use $-2$.
+
+The programs replace one of the two evaluations at $\pm2$ in
+PR 356 with an evaluation at $-1/2$ while keeping the same
+addition count. The row $(-8,4,-2,1)$ gives the longer, signed
+high limb a coefficient of $1$. For a 399-bit input split into
+limbs of $99,99,99,102$ bits, this row needs 104 bits. Either
+row $(1,\pm2,4,\pm8)$ needs 106 bits. The smaller product
+reduces the cost of the subsequent recursion.
