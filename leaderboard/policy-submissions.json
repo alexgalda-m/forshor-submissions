@@ -5706,6 +5706,31 @@
    "phaseProductEntry": "a5966b112c5a85770019153634c0f80305f0bc67"
   },
   {
+   "policy_id": "a305fef94a760642ed4b833ff38723824f03df61",
+   "digest": "69df1dd842f5d167f599100ac13856dc73e58c712dbc10b6a708d40905e6b1ba",
+   "mode": "PhaseProduct",
+   "board": "pp",
+   "sha256": "bdc39ef2f0980d2834642bc3c163f91bcdc81226674b608939c90633ca65a680",
+   "path": "results/policy-submissions/a305fef94a760642ed4b833ff38723824f03df61",
+   "source": {
+    "repository": "zapatacomputing/forshor-submissions",
+    "pr_number": 370,
+    "github_login": "Rqcker",
+    "run_id": "49386580156",
+    "created_at": "2026-12-14T20:37:19+00:00"
+   },
+   "route": "tree",
+   "readout": "coherent",
+   "boards": [
+    "pp",
+    "full"
+   ],
+   "leaf": {
+    "schema": "forshor.phase-leaf/v1",
+    "form": "signed_product"
+   }
+  },
+  {
    "policy_id": "56b0dcc5dafca1fa266299f281170d43962e2cd5",
    "digest": "794d101b0b2cbff7f0f97d511d5989961b2021affa1d27af0ab8e048811b0dfd",
    "mode": "PhaseProduct",
