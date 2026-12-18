@@ -6633,6 +6633,28 @@
     "form": "signed_product"
    },
    "phaseProductEntry": "f61d7300ced08919c83b075ee7598b210d98784a"
+  },
+  {
+   "policy_id": "519c77bc09f4edb32001ca626f83ced8c895c09e",
+   "digest": "a2615f9f74f595ce8ecb4dc6cf62600550421fce5ff574e206a2e446f553bdd2",
+   "mode": "PhaseProduct",
+   "board": "pp",
+   "sha256": "737e206e5674f382a9b497b9a5386cf796f66cd1884348e8758e4953fb31dd8c",
+   "path": "results/policy-submissions/519c77bc09f4edb32001ca626f83ced8c895c09e",
+   "source": {
+    "repository": "zapatacomputing/forshor-submissions",
+    "pr_number": 403,
+    "github_login": "courtneyjzapata",
+    "run_id": "50283487721",
+    "created_at": "2026-12-18T11:17:20Z"
+   },
+   "readout": "coherent",
+   "boards": [
+    "pp",
+    "full"
+   ],
+   "overflow": "shave",
+   "shaveCanonicalDigest": "2723e486b499e85b400fec5bb661d48792550675f7fdab3fe3ceca7ab381a662"
   }
  ]
 }

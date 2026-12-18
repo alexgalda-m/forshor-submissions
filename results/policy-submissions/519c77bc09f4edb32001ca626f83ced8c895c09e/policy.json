@@ -1,0 +1,129 @@
+{
+ "digest": "a2615f9f74f595ce8ecb4dc6cf62600550421fce5ff574e206a2e446f553bdd2",
+ "mode": "PhaseProduct",
+ "board": "pp",
+ "policy": {
+  "name": "forshor-printed-shave",
+  "mode": "PhaseProduct",
+  "bands": [
+   {
+    "threshold": 81,
+    "mode": "PhaseProduct",
+    "k": 3,
+    "point_order": [
+     "0",
+     "1",
+     "inf",
+     "-1",
+     "-2"
+    ],
+    "operations": [
+     [
+      "phaseProduct",
+      0
+     ],
+     [
+      "addScaled",
+      0,
+      1,
+      1,
+      0
+     ],
+     [
+      "addScaled",
+      0,
+      2,
+      1,
+      0
+     ],
+     [
+      "phaseProduct",
+      0
+     ],
+     [
+      "addScaled",
+      0,
+      2,
+      -1,
+      0
+     ],
+     [
+      "addScaled",
+      0,
+      1,
+      -1,
+      0
+     ],
+     [
+      "phaseProduct",
+      2
+     ],
+     [
+      "addScaled",
+      0,
+      1,
+      -1,
+      0
+     ],
+     [
+      "addScaled",
+      0,
+      2,
+      1,
+      0
+     ],
+     [
+      "phaseProduct",
+      0
+     ],
+     [
+      "addScaled",
+      0,
+      2,
+      -1,
+      0
+     ],
+     [
+      "addScaled",
+      0,
+      1,
+      1,
+      0
+     ],
+     [
+      "addScaled",
+      0,
+      1,
+      -1,
+      1
+     ],
+     [
+      "addScaled",
+      0,
+      2,
+      1,
+      2
+     ],
+     [
+      "phaseProduct",
+      0
+     ],
+     [
+      "addScaled",
+      0,
+      2,
+      -1,
+      2
+     ],
+     [
+      "addScaled",
+      0,
+      1,
+      1,
+      1
+     ]
+    ]
+   }
+  ]
+ }
+}
