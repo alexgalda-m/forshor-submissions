@@ -6655,6 +6655,26 @@
    ],
    "overflow": "shave",
    "shaveCanonicalDigest": "2723e486b499e85b400fec5bb661d48792550675f7fdab3fe3ceca7ab381a662"
+  },
+  {
+   "policy_id": "1f80eac340abf0a93049949223e449157a4923f0",
+   "digest": "7f5ed1f014cbcc582ea7b40094740bac758f69c1557a82cef4f3e1b180d6671c",
+   "mode": "PhaseTripleProduct",
+   "board": "ptp",
+   "sha256": "70308e446a9bf501a62ed3c1f97de247eabda9fd46fe55611bca26bd2846fae7",
+   "path": "results/policy-submissions/1f80eac340abf0a93049949223e449157a4923f0",
+   "source": {
+    "repository": "zapatacomputing/forshor-submissions",
+    "pr_number": 409,
+    "github_login": "npdeep",
+    "run_id": "50671567215",
+    "created_at": "2026-12-20T19:53:15Z"
+   },
+   "readout": "coherent",
+   "boards": [
+    "ptp"
+   ],
+   "adder": "sliced"
   }
  ]
 }
