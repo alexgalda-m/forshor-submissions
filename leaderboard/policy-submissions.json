@@ -6775,6 +6775,42 @@
     "full"
    ],
    "adder": "sliced"
+  },
+  {
+   "policy_id": "5f7edd5bafc3360b081c3287adff78557bd5a716",
+   "digest": "9ac8cd8e210e33b6cc893391c4be54775947d15c2c1e5776107506113f4ca152",
+   "mode": "PhaseProduct",
+   "board": "pp",
+   "sha256": "4d63e34e4ff2ccf59eb166dad99cc906fb7bf1621c46407fa6636e17354cf57e",
+   "path": "results/policy-submissions/5f7edd5bafc3360b081c3287adff78557bd5a716",
+   "source": {
+    "repository": "zapatacomputing/forshor-submissions",
+    "pr_number": 417,
+    "github_login": "npdeep",
+    "run_id": "50705761815",
+    "created_at": "2026-12-21T01:16:55Z"
+   },
+   "readout": "semiclassical",
+   "boards": [
+    "full"
+   ],
+   "aqft": {
+    "dataCarry": {
+     "choice": "arithmeticCT",
+     "t": 46
+    },
+    "schema": "forshor.aqft-driver/v1",
+    "scratch": {
+     "choice": "arithmeticCT",
+     "t": 45
+    },
+    "work": {
+     "choice": "arithmeticCT",
+     "t": 46
+    }
+   },
+   "adder": "sliced",
+   "phaseProductEntry": "8e96e12ee88b3f46d440af4b3a6a05bab4fee4c1"
   }
  ]
 }
