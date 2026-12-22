@@ -10,10 +10,9 @@
 // their head branch name: `submission/web/<web-handle>/<12-hex>`. The typed display name never
 // enters git, the PR, or this repository.
 //
-// PLACEHOLDER: replace `null` with the positive integer numeric GitHub user ID of the dedicated
-// web-submission machine-user account once that account is created (`gh api users/<login> --jq .id`).
-// While `null`, no account is treated as the web-submission account (fail-closed).
-const WEB_ACCOUNT_ID = null;
+// Dedicated outside-org web-submission account (`jcourtneytemp`, type User, no org/repo role).
+// Verified via `gh api users/jcourtneytemp --jq .id`.
+const WEB_ACCOUNT_ID = 332052457;
 
 const WEB_HANDLE_PREFIX = 'web--';
 const WEB_HANDLE_PATTERN = /^web--[a-z2-7]{10}$/;

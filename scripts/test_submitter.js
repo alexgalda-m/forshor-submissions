@@ -10,10 +10,19 @@ const HANDLE = 'web--abcdefgh23';
 const GOOD_BRANCH = `submission/web/${HANDLE}/0123456789ab`;
 
 test('ordinary pull requests keep their GitHub author login', () => {
+  assert.equal(submitter.WEB_ACCOUNT_ID, 332052457);
   const pr = { user: { id: 42, login: 'alice-solver' }, head: { ref: 'submission/q1/20261221-abcdef' } };
+  assert.equal(submitter.submitterOf(pr), 'alice-solver');
   assert.equal(submitter.submitterOf(pr, { webAccountId: WEB_ID }), 'alice-solver');
   assert.equal(submitter.submitterOf(pr, { webAccountId: null }), 'alice-solver');
   assert.equal(submitter.mentionLoginOf(pr, { webAccountId: WEB_ID }), 'alice-solver');
+});
+
+test('the configured default WEB_ACCOUNT_ID (jcourtneytemp) resolves its opaque handle without override', () => {
+  const pr = { user: { id: 332052457, login: 'jcourtneytemp' }, head: { ref: GOOD_BRANCH } };
+  assert.equal(submitter.submitterOf(pr), HANDLE);
+  assert.equal(submitter.mentionLoginOf(pr), null);
+  assert.throws(() => submitter.assertNotWebAccount(pr), /Legacy table submissions/);
 });
 
 test('the configured web-submission account resolves its opaque handle from the head branch', () => {
